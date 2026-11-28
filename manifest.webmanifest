@@ -1,0 +1,22 @@
+{
+  "name": "社畜防線 - 終極生存戰",
+  "short_name": "社畜防線",
+  "description": "老闆奪命連環 Call！五關、75 題，撐得過組長到董事長的職場生存考驗嗎？",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1320",
+  "theme_color": "#0b1320",
+  "lang": "zh-TW",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
